@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 48 960 492" font-family="Montserrat, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6b78"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" fill="#f8fafc"/>
+
+  <!-- rótulos laterais -->
+  <g font-size="14" font-weight="700" fill="#5b6b78">
+    <text x="20" y="92">EFEITOS</text>
+    <text x="20" y="104" font-size="11" font-weight="400">(copa)</text>
+    <text x="20" y="214">PROBLEMA</text>
+    <text x="20" y="230">CENTRAL</text>
+    <text x="20" y="226" font-size="11" font-weight="400" dy="16">(tronco)</text>
+    <text font-size="14" x="20" y="342">CAUSAS</text>
+    <text x="20" y="462">CAUSAS</text>
+    <text x="20" y="478">RAIZ</text>
+  </g>
+
+  <!-- Efeitos -->
+  <g font-size="14" fill="#00365d" text-anchor="middle">
+    <rect x="140" y="60" width="240" height="56" rx="10" fill="#eef3f9" stroke="#00365d" stroke-width="1.5"/>
+    <text font-size="14.5" x="260" y="84">Fila de reservas de</text><text font-size="14.5" x="260" y="102">até 3 semanas</text>
+    <rect x="400" y="60" width="240" height="56" rx="10" fill="#eef3f9" stroke="#00365d" stroke-width="1.5"/>
+    <text font-size="14.5" x="520" y="84">Alunos estudam sem o livro</text><text font-size="14.5" x="520" y="102">na semana de prova</text>
+    <rect x="660" y="60" width="270" height="56" rx="10" fill="#eef3f9" stroke="#00365d" stroke-width="1.5"/>
+    <text font-size="14.5" x="795" y="84">Faculdade compra exemplares</text><text font-size="14.5" x="795" y="102">extras sem necessidade</text>
+  </g>
+
+  <!-- Problema central -->
+  <rect x="240" y="180" width="560" height="64" rx="12" fill="#E8A33D"/>
+  <text x="520" y="219" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Livros emprestados não voltam no prazo</text>
+  <line x1="420" y1="178" x2="290" y2="120" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <line x1="520" y1="178" x2="520" y2="120" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <line x1="620" y1="178" x2="760" y2="120" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+
+  <!-- Causas -->
+  <g font-size="14" fill="#3f4a56" text-anchor="middle">
+    <rect x="140" y="310" width="240" height="56" rx="10" fill="#fff" stroke="#9a6514" stroke-width="1.5"/>
+    <text font-size="14.5" x="260" y="334">Aluno esquece a data</text><text font-size="14.5" x="260" y="352">de devolução</text>
+    <rect x="400" y="310" width="240" height="56" rx="10" fill="#fff" stroke="#9a6514" stroke-width="1.5"/>
+    <text font-size="14.5" x="520" y="334">Atraso não tem</text><text font-size="14.5" x="520" y="352">consequência</text>
+    <rect x="660" y="310" width="270" height="56" rx="10" fill="#fff" stroke="#9a6514" stroke-width="1.5"/>
+    <text font-size="14.5" x="795" y="334">Prazo de 7 dias é curto</text><text font-size="14.5" x="795" y="352">para livros-texto</text>
+  </g>
+  <line x1="260" y1="308" x2="400" y2="248" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <line x1="520" y1="308" x2="520" y2="248" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <line x1="795" y1="308" x2="650" y2="248" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+
+  <!-- Causas raiz -->
+  <g font-size="13" fill="#3f4a56" text-anchor="middle">
+    <rect x="140" y="430" width="240" height="56" rx="10" fill="#f6efe2" stroke="#9a6514" stroke-dasharray="5 3"/>
+    <text font-size="14.5" x="260" y="453">Lembrete só existe no</text><text font-size="14.5" x="260" y="471">carimbo do livro</text>
+    <rect x="400" y="430" width="240" height="56" rx="10" fill="#f6efe2" stroke="#9a6514" stroke-dasharray="5 3"/>
+    <text font-size="14.5" x="520" y="453">Sistema não bloqueia novo</text><text font-size="14.5" x="520" y="471">empréstimo de quem atrasa</text>
+    <rect x="660" y="430" width="270" height="56" rx="10" fill="#f6efe2" stroke="#9a6514" stroke-dasharray="5 3"/>
+    <text font-size="14.5" x="795" y="453">Regra de prazo é a mesma para</text><text font-size="14.5" x="795" y="471">romance e livro do semestre</text>
+  </g>
+  <line x1="260" y1="428" x2="260" y2="370" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <line x1="520" y1="428" x2="520" y2="370" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <line x1="795" y1="428" x2="795" y2="370" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+
+  <text x="480" y="522" text-anchor="middle" font-size="14.5" fill="#00365d"><tspan font-weight="700">Causas raiz</tspan> viram requisitos · <tspan font-weight="700">efeitos</tspan> viram métricas de sucesso e critérios de aceite</text>
+</svg>

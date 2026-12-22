@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 44 960 496" font-family="Montserrat, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#00365d"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#E8A33D"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" fill="#f8fafc"/>
+
+  <!-- Faixa de cima: resolução de problemas -->
+  <text x="40" y="70" font-size="15" font-weight="700" fill="#9a6514">RESOLUÇÃO DE PROBLEMAS COMPLEXOS  (o pensamento)</text>
+  <g text-anchor="middle">
+    <rect x="40" y="82" width="200" height="104" rx="12" fill="#fff6e6" stroke="#E8A33D" stroke-width="2"/>
+    <text x="140" y="110" font-size="17" font-weight="700" fill="#9a6514">1. Entender</text>
+    <text x="140" y="134" font-size="14.5" fill="#3f4a56">5 Porquês</text>
+    <text x="140" y="152" font-size="14.5" fill="#3f4a56">Árvore de problemas</text>
+    <text x="140" y="170" font-size="14.5" fill="#3f4a56">Perguntas e premissas</text>
+
+    <rect x="270" y="82" width="200" height="104" rx="12" fill="#fff6e6" stroke="#E8A33D" stroke-width="2"/>
+    <text x="370" y="110" font-size="17" font-weight="700" fill="#9a6514">2. Planejar</text>
+    <text x="370" y="134" font-size="14.5" fill="#3f4a56">Primeiros princípios</text>
+    <text x="370" y="152" font-size="14.5" fill="#3f4a56">Decomposição funcional</text>
+    <text x="370" y="170" font-size="14.5" fill="#3f4a56">Escolher entre opções</text>
+
+    <rect x="500" y="82" width="200" height="104" rx="12" fill="#fff6e6" stroke="#E8A33D" stroke-width="2"/>
+    <text x="600" y="110" font-size="17" font-weight="700" fill="#9a6514">3. Executar</text>
+    <text x="600" y="134" font-size="14.5" fill="#3f4a56">Atacar um subproblema</text>
+    <text x="600" y="152" font-size="14.5" fill="#3f4a56">de cada vez</text>
+
+    <rect x="730" y="82" width="200" height="104" rx="12" fill="#fff6e6" stroke="#E8A33D" stroke-width="2"/>
+    <text x="830" y="110" font-size="17" font-weight="700" fill="#9a6514">4. Verificar</text>
+    <text x="830" y="134" font-size="14.5" fill="#3f4a56">Resolveu o problema</text>
+    <text x="830" y="152" font-size="14.5" fill="#3f4a56">ou só o sintoma?</text>
+  </g>
+  <line x1="242" y1="134" x2="266" y2="134" stroke="#E8A33D" stroke-width="2.5" marker-end="url(#b)"/>
+  <line x1="472" y1="134" x2="496" y2="134" stroke="#E8A33D" stroke-width="2.5" marker-end="url(#b)"/>
+  <line x1="702" y1="134" x2="726" y2="134" stroke="#E8A33D" stroke-width="2.5" marker-end="url(#b)"/>
+
+  <!-- Pontes -->
+  <g font-size="12.5" font-style="italic" fill="#00365d" text-anchor="middle">
+    <line x1="140" y1="190" x2="140" y2="282" stroke="#00365d" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+    <rect x="62" y="216" width="156" height="40" rx="6" fill="#fbfaf7"/>
+    <text font-size="13.5" x="140" y="232">causas raiz →</text><text font-size="13.5" x="140" y="249">requisitos</text>
+    <line x1="370" y1="190" x2="370" y2="282" stroke="#00365d" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+    <rect x="292" y="216" width="156" height="40" rx="6" fill="#fbfaf7"/>
+    <text font-size="13.5" x="370" y="232">funções →</text><text font-size="11" x="370" y="249">componentes e decisões</text>
+    <line x1="600" y1="190" x2="600" y2="282" stroke="#00365d" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+    <rect x="522" y="216" width="156" height="40" rx="6" fill="#fbfaf7"/>
+    <text font-size="13.5" x="600" y="232">subproblemas →</text><text font-size="13.5" x="600" y="249">tarefas</text>
+    <line x1="830" y1="190" x2="830" y2="282" stroke="#00365d" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+    <rect x="752" y="216" width="156" height="40" rx="6" fill="#fbfaf7"/>
+    <text font-size="13.5" x="830" y="232">efeitos →</text><text font-size="13.5" x="830" y="249">critérios de aceite</text>
+  </g>
+
+  <!-- Faixa de baixo: SDD -->
+  <text x="40" y="304" font-size="15" font-weight="700" fill="#00365d">SPEC-DRIVEN DEVELOPMENT NO KIRO  (o registro e a execução)</text>
+  <g text-anchor="middle">
+    <rect x="40" y="316" width="200" height="104" rx="12" fill="#00365d"/>
+    <text x="140" y="346" font-size="17" font-weight="700" fill="#fff">Requisitos</text>
+    <text x="140" y="370" font-size="14.5" fill="#dbe6f2">product.md</text>
+    <text x="140" y="388" font-size="14.5" fill="#dbe6f2">requirements.md</text>
+
+    <rect x="270" y="316" width="200" height="104" rx="12" fill="#00365d"/>
+    <text x="370" y="346" font-size="17" font-weight="700" fill="#fff">Design</text>
+    <text x="370" y="370" font-size="14.5" fill="#dbe6f2">design.md</text>
+    <text x="370" y="388" font-size="14.5" fill="#dbe6f2">ADRs, diagramas C4</text>
+
+    <rect x="500" y="316" width="200" height="104" rx="12" fill="#00365d"/>
+    <text x="600" y="346" font-size="17" font-weight="700" fill="#fff">Tarefas → Código</text>
+    <text x="600" y="370" font-size="14.5" fill="#dbe6f2">tasks.md</text>
+    <text x="600" y="388" font-size="14.5" fill="#dbe6f2">executadas com a IA</text>
+
+    <rect x="730" y="316" width="200" height="104" rx="12" fill="#00365d"/>
+    <text x="830" y="346" font-size="17" font-weight="700" fill="#fff">Validação</text>
+    <text x="830" y="370" font-size="14.5" fill="#dbe6f2">harness: Gherkin,</text>
+    <text x="830" y="388" font-size="14.5" fill="#dbe6f2">contratos, checklist</text>
+  </g>
+  <line x1="242" y1="368" x2="266" y2="368" stroke="#00365d" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="472" y1="368" x2="496" y2="368" stroke="#00365d" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="702" y1="368" x2="726" y2="368" stroke="#00365d" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <!-- Feedback -->
+  <path d="M830,422 L830,470 L140,470 L140,426" fill="none" stroke="#E8A33D" stroke-width="3" marker-end="url(#b)"/>
+  <rect x="250" y="455" width="460" height="30" rx="6" fill="#fbfaf7"/>
+  <text x="480" y="476" text-anchor="middle" font-size="15" font-weight="700" fill="#9a6514">Feedback: o que a validação ensina volta para a spec</text>
+  <text x="480" y="515" text-anchor="middle" font-size="15" fill="#3f4a56">Problema complexo = sondar → perceber → responder. A spec é o que torna cada volta do ciclo <tspan font-weight="700">registrada e verificável</tspan>.</text>
+</svg>

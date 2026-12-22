@@ -1,0 +1,18 @@
+# SO e editores
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+
+# Python (scripts de apoio)
+__pycache__/
+*.pyc
+.venv/
+
+# Node (marp-cli local)
+node_modules/
+
+# Segredos
+.env
+*.pem
+*.key

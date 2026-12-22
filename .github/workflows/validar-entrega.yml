@@ -1,0 +1,64 @@
+name: Validar entrega
+
+# Roda no contexto do repositório base, sem fazer checkout do código do fork:
+# apenas lê a lista de arquivos do PR pela API.
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize, edited]
+
+permissions:
+  pull-requests: write
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verificar escopo, caminho e título do PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+          ADMIN_LOGIN: AleTavares
+        run: |
+          set -euo pipefail
+          if [ "$PR_AUTHOR" = "$ADMIN_LOGIN" ]; then
+            echo "PR do professor: validação não se aplica."; exit 0
+          fi
+
+          FILES=$(gh api "repos/$REPO/pulls/$PR_NUMBER/files" --paginate --jq '.[].filename')
+          echo "Arquivos do PR:"; echo "$FILES"
+          ERROS=""
+
+          # 1) Só pode haver arquivos entregas/aula-XX/RA/entrega.md
+          INVALIDOS=$(echo "$FILES" | grep -vE '^entregas/aula-(0[1-9]|1[0-5])/[0-9A-Za-z_-]+/entrega\.md$' || true)
+          if [ -n "$INVALIDOS" ]; then
+            ERROS="${ERROS}\n- Arquivos não permitidos (só entregas/aula-XX/SEU-RA/entrega.md):\n$(echo "$INVALIDOS" | sed 's/^/  - `/; s/$/`/')"
+          fi
+
+          # 2) Apenas um arquivo por PR
+          QTD=$(echo "$FILES" | grep -c . || true)
+          if [ "$QTD" -ne 1 ]; then
+            ERROS="${ERROS}\n- O PR deve conter exatamente 1 arquivo (contém $QTD)."
+          fi
+
+          # 3) Título no padrão [Aula XX] RA: NNN - Nome
+          if ! echo "$PR_TITLE" | grep -qE '^\[Aula (0[1-9]|1[0-5])\] RA: [0-9A-Za-z_-]+ - .+'; then
+            ERROS="${ERROS}\n- Título fora do padrão. Use: \`[Aula XX] RA: SEU-RA - SEU NOME\`"
+          fi
+
+          # 4) Aula do título bate com a pasta
+          AULA_T=$(echo "$PR_TITLE" | sed -nE 's/^\[Aula ([0-9]{2})\].*/\1/p')
+          AULA_P=$(echo "$FILES" | sed -nE 's#^entregas/aula-([0-9]{2})/.*#\1#p' | head -1)
+          if [ -n "$AULA_T" ] && [ -n "$AULA_P" ] && [ "$AULA_T" != "$AULA_P" ]; then
+            ERROS="${ERROS}\n- A aula do título ($AULA_T) é diferente da pasta (aula-$AULA_P)."
+          fi
+
+          if [ -n "$ERROS" ]; then
+            printf "## ❌ Entrega bloqueada\n\nCorrija os itens abaixo e faça um novo commit na mesma branch:\n%b\n\nRegras completas: entregas/README.md\n" "$ERROS" > corpo.md
+            gh pr comment "$PR_NUMBER" --repo "$REPO" --body-file corpo.md
+            exit 1
+          fi
+          gh pr comment "$PR_NUMBER" --repo "$REPO" --body "✅ Estrutura da entrega válida. Aguarde a correção do professor."

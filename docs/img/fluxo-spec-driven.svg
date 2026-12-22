@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 84 1000 356" font-family="Montserrat, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6b78"/>
+    </marker>
+    <marker id="v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#21699e"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="440" fill="#f8fafc"/>
+
+  <!-- a spec -->
+  <rect x="20" y="96" width="150" height="150" rx="14" fill="#00365d"/>
+  <path d="M70 118 L106 118 L120 132 L120 182 L70 182 Z" fill="#fff"/>
+  <path d="M106 118 L106 132 L120 132" fill="none" stroke="#a9d9ec" stroke-width="2"/>
+  <text x="95" y="156" text-anchor="middle" font-size="16" font-weight="800" fill="#00365d">M↓</text>
+  <path d="M79 168 L111 168" fill="none" stroke="#a9d9ec" stroke-width="2"/>
+  <text x="95" y="212" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Spec</text>
+  <text x="95" y="232" text-anchor="middle" font-size="12" fill="#a9d9ec">Markdown, versionada</text>
+
+  <!-- 1. requisitos -->
+  <line x1="172" y1="171" x2="214" y2="171" stroke="#5b6b78" stroke-width="2.5" marker-end="url(#s)"/>
+  <rect x="218" y="96" width="130" height="150" rx="12" fill="#eef3f9" stroke="#00365d" stroke-width="1.5"/>
+  <text x="283" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#00365d">Requisitos</text>
+  <rect x="255" y="140" width="12" height="12" rx="2" fill="#fff" stroke="#21699e" stroke-width="1.5"/>
+  <path d="M257 146 L260 149 L265 142" fill="none" stroke="#3C8D5A" stroke-width="2"/>
+  <path d="M273 146 L312 146" fill="none" stroke="#5b6b78" stroke-width="2"/>
+  <rect x="255" y="160" width="12" height="12" rx="2" fill="#fff" stroke="#21699e" stroke-width="1.5"/>
+  <path d="M257 166 L260 169 L265 162" fill="none" stroke="#3C8D5A" stroke-width="2"/>
+  <path d="M273 166 L304 166" fill="none" stroke="#5b6b78" stroke-width="2"/>
+  <rect x="255" y="180" width="12" height="12" rx="2" fill="#fff" stroke="#21699e" stroke-width="1.5"/>
+  <path d="M273 186 L310 186" fill="none" stroke="#5b6b78" stroke-width="2"/>
+  <text x="283" y="226" text-anchor="middle" font-size="12" fill="#5b6b78">requirements.md</text>
+
+  <!-- 2. design -->
+  <line x1="350" y1="171" x2="370" y2="171" stroke="#5b6b78" stroke-width="2.5" marker-end="url(#s)"/>
+  <rect x="374" y="96" width="130" height="150" rx="12" fill="#eef3f9" stroke="#00365d" stroke-width="1.5"/>
+  <text x="439" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#00365d">Design</text>
+  <rect x="409" y="137" width="60" height="58" rx="4" fill="#21699e"/>
+  <rect x="414" y="143" width="22" height="16" rx="2" fill="none" stroke="#fff" stroke-width="1.5"/>
+  <rect x="442" y="173" width="22" height="16" rx="2" fill="none" stroke="#fff" stroke-width="1.5"/>
+  <path d="M436 151 L453 151 L453 173" fill="none" stroke="#a9d9ec" stroke-width="1.5"/>
+  <text x="439" y="226" text-anchor="middle" font-size="12" fill="#5b6b78">design.md · ADRs</text>
+
+  <!-- 3. tarefas -->
+  <line x1="506" y1="171" x2="526" y2="171" stroke="#5b6b78" stroke-width="2.5" marker-end="url(#s)"/>
+  <rect x="530" y="96" width="130" height="150" rx="12" fill="#eef3f9" stroke="#00365d" stroke-width="1.5"/>
+  <text x="595" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#00365d">Tarefas</text>
+  <rect x="562" y="137" width="20" height="58" rx="3" fill="#fff" stroke="#a9d9ec" stroke-width="1.5"/>
+  <rect x="585" y="137" width="20" height="58" rx="3" fill="#fff" stroke="#a9d9ec" stroke-width="1.5"/>
+  <rect x="608" y="137" width="20" height="58" rx="3" fill="#fff" stroke="#a9d9ec" stroke-width="1.5"/>
+  <rect x="565" y="143" width="14" height="8" rx="2" fill="#E8A33D"/>
+  <rect x="565" y="155" width="14" height="8" rx="2" fill="#E8A33D"/>
+  <rect x="588" y="143" width="14" height="8" rx="2" fill="#21699e"/>
+  <rect x="611" y="143" width="14" height="8" rx="2" fill="#3C8D5A"/>
+  <rect x="611" y="155" width="14" height="8" rx="2" fill="#3C8D5A"/>
+  <text x="595" y="226" text-anchor="middle" font-size="12" fill="#5b6b78">tasks.md</text>
+
+  <!-- 4. código -->
+  <line x1="662" y1="171" x2="682" y2="171" stroke="#5b6b78" stroke-width="2.5" marker-end="url(#s)"/>
+  <rect x="686" y="96" width="130" height="150" rx="12" fill="#eef3f9" stroke="#00365d" stroke-width="1.5"/>
+  <text x="751" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#00365d">Código</text>
+  <rect x="716" y="137" width="70" height="58" rx="5" fill="#182835"/>
+  <circle cx="723" cy="143" r="2" fill="#C8453B"/>
+  <circle cx="730" cy="143" r="2" fill="#E8A33D"/>
+  <circle cx="737" cy="143" r="2" fill="#3C8D5A"/>
+  <text x="751" y="178" text-anchor="middle" font-size="16" font-weight="700" fill="#a9d9ec" font-family="Consolas, monospace">{ / }</text>
+  <text x="751" y="226" text-anchor="middle" font-size="12" fill="#5b6b78">agente no Kiro</text>
+
+  <!-- 5. validação -->
+  <line x1="818" y1="171" x2="838" y2="171" stroke="#5b6b78" stroke-width="2.5" marker-end="url(#s)"/>
+  <rect x="842" y="96" width="138" height="150" rx="12" fill="#e3f1f9" stroke="#21699e" stroke-width="2"/>
+  <text x="911" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#00365d">Validação</text>
+  <circle cx="903" cy="162" r="20" fill="#fff" stroke="#21699e" stroke-width="3"/>
+  <path d="M894 162 L901 169 L913 155" fill="none" stroke="#3C8D5A" stroke-width="3"/>
+  <path d="M917 177 L931 191" fill="none" stroke="#21699e" stroke-width="5"/>
+  <text x="911" y="226" text-anchor="middle" font-size="12" fill="#5b6b78">testes · harness</text>
+
+  <!-- volta: o que a validação ensina -->
+  <path d="M911 248 L911 340 L522 340" fill="none" stroke="#21699e" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#v)"/>
+  <rect x="218" y="296" width="300" height="88" rx="14" fill="#fff" stroke="#21699e" stroke-width="2"/>
+  <path d="M250 330 A14 14 0 1 1 252 348" fill="none" stroke="#21699e" stroke-width="2.5"/>
+  <path d="M246 324 L250 331 L257 327" fill="none" stroke="#21699e" stroke-width="2.5"/>
+  <text x="380" y="333" text-anchor="middle" font-size="16" font-weight="700" fill="#00365d">Feedback + refinamento</text>
+  <text x="380" y="356" text-anchor="middle" font-size="12.5" fill="#5b6b78">o que a validação ensina</text>
+  <text x="380" y="372" text-anchor="middle" font-size="12.5" fill="#5b6b78">vira mudança na spec</text>
+  <path d="M216 340 L95 340 L95 250" fill="none" stroke="#21699e" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#v)"/>
+
+  <text x="500" y="420" text-anchor="middle" font-size="14" fill="#5b6b78">A spec é um artefato <tspan font-weight="700" fill="#00365d">vivo</tspan>: cada volta do ciclo fica registrada e pode ser verificada.</text>
+</svg>

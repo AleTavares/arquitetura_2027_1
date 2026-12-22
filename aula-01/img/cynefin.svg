@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 44 960 516" font-family="Montserrat, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6b78"/>
+    </marker>
+  </defs>
+  <rect width="960" height="560" fill="#f8fafc"/>
+
+  <!-- complexo -->
+  <rect x="30" y="56" width="444" height="190" rx="14" fill="#fff6e6" stroke="#E8A33D" stroke-width="2"/>
+  <text x="50" y="90" font-size="21" font-weight="700" fill="#9a6514">COMPLEXO</text>
+  <text x="50" y="116" font-size="15.5" fill="#3f4a56">Causa e efeito só ficam claros depois.</text>
+  <text x="50" y="135" font-size="15.5" fill="#3f4a56">Não há resposta certa; há a que funciona.</text>
+  <rect x="50" y="153" width="112" height="32" rx="16" fill="#E8A33D"/>
+  <text x="106" y="174" text-anchor="middle" font-size="15.5" font-weight="700" fill="#fff">Sondar</text>
+  <line x1="164" y1="169" x2="183" y2="169" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <rect x="186" y="153" width="112" height="32" rx="16" fill="#fff" stroke="#E8A33D" stroke-width="1.5"/>
+  <text x="242" y="174" text-anchor="middle" font-size="15.5" font-weight="700" fill="#9a6514">Perceber</text>
+  <line x1="300" y1="169" x2="319" y2="169" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <rect x="322" y="153" width="112" height="32" rx="16" fill="#fff" stroke="#E8A33D" stroke-width="1.5"/>
+  <text x="378" y="174" text-anchor="middle" font-size="15.5" font-weight="700" fill="#9a6514">Responder</text>
+  <text x="50" y="208" font-size="15.5" fill="#5b6b78">Experimentos pequenos, aprender, ajustar</text>
+  <text x="50" y="231" font-size="15.5" font-style="italic" fill="#9a6514">"Fazer a Prato Cheio parar de desperdiçar comida"</text>
+
+  <!-- complicado -->
+  <rect x="486" y="56" width="444" height="190" rx="14" fill="#eef3f9" stroke="#00365d" stroke-width="2"/>
+  <text x="506" y="90" font-size="21" font-weight="700" fill="#00365d">COMPLICADO</text>
+  <text x="506" y="116" font-size="15.5" fill="#3f4a56">Muitas partes, mas causa e efeito</text>
+  <text x="506" y="135" font-size="15.5" fill="#3f4a56">são conhecidos por quem é especialista.</text>
+  <rect x="506" y="153" width="112" height="32" rx="16" fill="#00365d"/>
+  <text x="562" y="174" text-anchor="middle" font-size="15.5" font-weight="700" fill="#fff">Perceber</text>
+  <line x1="620" y1="169" x2="639" y2="169" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <rect x="642" y="153" width="112" height="32" rx="16" fill="#fff" stroke="#00365d" stroke-width="1.5"/>
+  <text x="698" y="174" text-anchor="middle" font-size="15.5" font-weight="700" fill="#00365d">Analisar</text>
+  <line x1="756" y1="169" x2="775" y2="169" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <rect x="778" y="153" width="112" height="32" rx="16" fill="#fff" stroke="#00365d" stroke-width="1.5"/>
+  <text x="834" y="174" text-anchor="middle" font-size="15.5" font-weight="700" fill="#00365d">Responder</text>
+  <text x="506" y="208" font-size="15.5" fill="#5b6b78">Chamar quem sabe, aplicar boa prática</text>
+  <text x="506" y="231" font-size="15.5" font-style="italic" fill="#00365d">"Calcular a rota mais curta para 12 coletas"</text>
+
+  <!-- caótico -->
+  <rect x="30" y="258" width="444" height="190" rx="14" fill="#fbeceb" stroke="#C8453B" stroke-width="2"/>
+  <text x="50" y="292" font-size="21" font-weight="700" fill="#C8453B">CAÓTICO</text>
+  <text x="50" y="318" font-size="15.5" fill="#3f4a56">Não há tempo para entender: é crise.</text>
+  <text x="50" y="337" font-size="15.5" fill="#3f4a56">Primeiro conter, depois compreender.</text>
+  <rect x="50" y="355" width="112" height="32" rx="16" fill="#C8453B"/>
+  <text x="106" y="376" text-anchor="middle" font-size="15.5" font-weight="700" fill="#fff">Agir</text>
+  <line x1="164" y1="371" x2="183" y2="371" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <rect x="186" y="355" width="112" height="32" rx="16" fill="#fff" stroke="#C8453B" stroke-width="1.5"/>
+  <text x="242" y="376" text-anchor="middle" font-size="15.5" font-weight="700" fill="#C8453B">Perceber</text>
+  <line x1="300" y1="371" x2="319" y2="371" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <rect x="322" y="355" width="112" height="32" rx="16" fill="#fff" stroke="#C8453B" stroke-width="1.5"/>
+  <text x="378" y="376" text-anchor="middle" font-size="15.5" font-weight="700" fill="#C8453B">Responder</text>
+  <text x="50" y="410" font-size="15.5" fill="#5b6b78">Estabilizar primeiro, analisar depois</text>
+  <text x="50" y="433" font-size="15.5" font-style="italic" fill="#C8453B">"O galpão alagou com as doações dentro"</text>
+
+  <!-- claro -->
+  <rect x="486" y="258" width="444" height="190" rx="14" fill="#eef7f1" stroke="#3C8D5A" stroke-width="2"/>
+  <text x="506" y="292" font-size="21" font-weight="700" fill="#2c6b43">CLARO</text>
+  <text x="506" y="318" font-size="15.5" fill="#3f4a56">Causa e efeito óbvios para qualquer um.</text>
+  <text x="506" y="337" font-size="15.5" fill="#3f4a56">A resposta já está no procedimento.</text>
+  <rect x="506" y="355" width="112" height="32" rx="16" fill="#3C8D5A"/>
+  <text x="562" y="376" text-anchor="middle" font-size="15.5" font-weight="700" fill="#fff">Perceber</text>
+  <line x1="620" y1="371" x2="639" y2="371" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <rect x="642" y="355" width="112" height="32" rx="16" fill="#fff" stroke="#3C8D5A" stroke-width="1.5"/>
+  <text x="698" y="376" text-anchor="middle" font-size="15.5" font-weight="700" fill="#2c6b43">Categorizar</text>
+  <line x1="756" y1="371" x2="775" y2="371" stroke="#5b6b78" stroke-width="2" marker-end="url(#s)"/>
+  <rect x="778" y="355" width="112" height="32" rx="16" fill="#fff" stroke="#3C8D5A" stroke-width="1.5"/>
+  <text x="834" y="376" text-anchor="middle" font-size="15.5" font-weight="700" fill="#2c6b43">Responder</text>
+  <text x="506" y="410" font-size="15.5" fill="#5b6b78">Seguir o procedimento</text>
+  <text x="506" y="433" font-size="15.5" font-style="italic" fill="#2c6b43">"Trocar a senha esquecida de um voluntário"</text>
+
+  <!-- eixo: ordem -->
+  <line x1="40" y1="478" x2="920" y2="478" stroke="#5b6b78" stroke-width="2" marker-start="url(#s)" marker-end="url(#s)"/>
+  <rect x="388" y="466" width="184" height="24" rx="12" fill="#fbfaf7" stroke="#5b6b78" stroke-width="1.2"/>
+  <text x="480" y="483" text-anchor="middle" font-size="13" font-weight="700" fill="#5b6b78" letter-spacing="1">CAUSA E EFEITO</text>
+  <text x="40" y="504" font-size="15.5" fill="#3f4a56"><tspan font-weight="700">Sem ordem:</tspan> só se entende olhando para trás</text>
+  <text x="920" y="504" text-anchor="end" font-size="15.5" fill="#3f4a56"><tspan font-weight="700">Ordenado:</tspan> dá para prever com análise</text>
+  <text x="480" y="542" text-anchor="middle" font-size="15.5" fill="#5b6b78">Arquitetura de soluções vive entre o <tspan font-weight="700" fill="#00365d">complicado</tspan> e o <tspan font-weight="700" fill="#9a6514">complexo</tspan>: por isso precisamos de método e de ciclos de validação.</text>
+</svg>
