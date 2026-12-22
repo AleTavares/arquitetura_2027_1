@@ -40,9 +40,3 @@ Ao final da aula o aluno será capaz de:
 
 - Conta no GitHub; Git instalado
 - **Kiro** instalado e com login feito ([docs/kiro.md](../docs/kiro.md))
-
-## Para o professor
-
-- Imprima ou projete os **6 cartões** da dinâmica (laboratório, Parte 1.1). Grupos de 4 a 5 alunos.
-- Faça a rodada *vibe* ao vivo no projetor antes dos alunos (Parte 4.1): o contraste com a rodada *spec* é o momento central da aula.
-- Confira antes da aula se o Kiro está instalado nos computadores do laboratório e se o login pelo GitHub funciona na rede da faculdade.
