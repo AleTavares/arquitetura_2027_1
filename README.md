@@ -183,7 +183,7 @@ Resumo do fluxo de cada TF:
 1. Desenvolva no `unifaat_arquitetura_portifolio`, numa branch `feature/aula-XX-...`, e faça merge na `main`.
 2. No seu fork deste repositório, crie a branch `entregas/aula-XX/SEU-RA`.
 3. Adicione **somente** `entregas/aula-XX/SEU-RA/entrega.md`.
-4. Abra o PR com o título `[Aula XX] RA: SEU-RA - SEU NOME`.
+4. Abra o PR com o título `[Aula XX] RA: SEU-RA`, sem o seu nome.
 
 O passo a passo completo está em [entregas/README.md](entregas/README.md) e no `TF.md` de cada aula. A estrutura do portfólio está em [docs/portfolio.md](docs/portfolio.md).
 

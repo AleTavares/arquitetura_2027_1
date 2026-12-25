@@ -100,7 +100,7 @@ EOF
 
 Portfólio da disciplina **Arquitetura de Solução** — UniFAAT 2027-1
 
-**Aluno:** Seu Nome · **RA:** 0000000000
+**Autoria:** seu usuário do GitHub (o nome é opcional; **não ponha o RA**, porque o repositório é público)
 
 Projeto: Operação Prato Cheio — arquitetura de uma solução para o banco de alimentos
 Rede Prato Cheio (Atibaia), construída com Spec-Driven Development no Kiro.

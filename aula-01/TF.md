@@ -32,8 +32,7 @@ Este TF fecha os artefatos que você começou no laboratório.
 ```markdown
 # Entrega — Aula 01: Do caos à primeira spec
 
-**Aluno:** [Seu nome completo]
-**RA:** [Seu RA]
+**RA:** [Seu RA, só números]
 **Data:** [Data da entrega]
 
 ## Repositório
@@ -86,7 +85,7 @@ Este TF fecha os artefatos que você começou no laboratório.
 ### Parte A — Portfólio (estrutura)
 
 - [ ] Repositório **público** chamado exatamente `unifaat_arquitetura_portifolio`
-- [ ] `README.md` com nome, RA, descrição do projeto e tabela de status das aulas
+- [ ] `README.md` com autoria (sem o RA), descrição do projeto e tabela de status das aulas
 - [ ] `.gitignore`
 - [ ] Pastas `aula-01/`, `docs/`, `.kiro/steering/` e `.kiro/specs/prato-cheio/`
 - [ ] `aula-01/README.md` explicando o que foi feito e com links para cada artefato
@@ -166,7 +165,7 @@ Este TF fecha os artefatos que você começou no laboratório.
 - **Branch:** `entregas/aula-01/SEU-RA`
 - **Target:** branch `main`
 - **Destino do arquivo:** `entregas/aula-01/SEU-RA/entrega.md`
-- **Título do PR:** `[Aula 01] RA: SEU-RA - SEU NOME`
+- **Título do PR:** `[Aula 01] RA: SEU-RA`
 
 ---
 
@@ -194,12 +193,12 @@ git checkout -b entregas/aula-01/SEU-RA
 mkdir -p entregas/aula-01/SEU-RA
 # Crie o arquivo entrega.md (modelo na seção Informações de Entrega)
 git add entregas/aula-01/SEU-RA/entrega.md
-git commit -m "feat(aula-01): entrega TF - SEU NOME (RA: SEU-RA)"
+git commit -m "feat(aula-01): entrega TF - RA SEU-RA"
 git push -u origin entregas/aula-01/SEU-RA
 ```
 
 Abra o Pull Request no GitHub com:
-- **Título:** `[Aula 01] RA: SEU-RA - SEU NOME`
+- **Título:** `[Aula 01] RA: SEU-RA`
 - **Base:** `main` (AleTavares/arquitetura_2027_1)
 - **Compare:** `entregas/aula-01/SEU-RA` (seu fork)
 
