@@ -43,7 +43,7 @@ git checkout -b entregas/aula-XX/SEU-RA
 mkdir -p entregas/aula-XX/SEU-RA
 # crie entregas/aula-XX/SEU-RA/entrega.md usando o modelo do TF.md da aula
 git add entregas/aula-XX/SEU-RA/entrega.md
-git commit -m "feat(aula-XX): entrega TF - SEU NOME (RA: SEU-RA)"
+git commit -m "feat(aula-XX): entrega TF - RA SEU-RA"
 git push -u origin entregas/aula-XX/SEU-RA
 ```
 
@@ -53,22 +53,24 @@ git push -u origin entregas/aula-XX/SEU-RA
 |---|---|
 | **Base** | `AleTavares/arquitetura_2027_1` → `main` |
 | **Compare** | `SEU-USUARIO/arquitetura_2027_1` → `entregas/aula-XX/SEU-RA` |
-| **Título** | `[Aula XX] RA: SEU-RA - SEU NOME` |
+| **Título** | `[Aula XX] RA: SEU-RA` |
 | **Descrição** | Preenchida automaticamente pelo template; marque o checklist |
 
-Exemplo de título: `[Aula 05] RA: 2027101234 - Maria Souza`
+Exemplo de título: `[Aula 05] RA: 2027101234`
 
 ---
 
 ## Regras do PR
 
 1. O PR contém **somente** `entregas/aula-XX/SEU-RA/entrega.md`. Qualquer arquivo fora de `entregas/` **bloqueia o PR automaticamente** (verificação "Validar entrega").
-2. **Um PR por aula.** Para corrigir, faça novo commit na mesma branch: o PR se atualiza sozinho.
+2. **Um PR por aula.** Para corrigir, faça novo commit na mesma branch: o PR se atualiza sozinho. A exceção é o PR recusado por causa do RA (regra 5).
 3. O link do portfólio deve abrir sem login (repositório **público**) e apontar para a pasta da aula na branch `main`.
-4. **Nunca** inclua tokens, senhas ou dados pessoais reais (CPF, telefone, endereço), nem no `entrega.md` nem no portfólio. Os dados da Prato Cheio usados no curso são fictícios.
-5. Evidências devem ser **suas**. Prints sem data/hora ou sem identificação podem ser recusados.
-6. **Prazo:** 1 semana após a aula. A data considerada é a do último commit no PR.
-7. Declare no `entrega.md` onde usou IA (Kiro ou outra) e o que revisou.
+4. **Só o RA, sem o nome.** Este repositório é público: não ponha o seu nome no título, no `entrega.md` nem na mensagem do commit. O RA vai em **três lugares**, sempre igual e só com números: a pasta, o título do PR e a linha `**RA:**` do `entrega.md`.
+5. **Confira o RA antes de abrir o PR.** O PR é **recusado e fechado automaticamente** se os três não baterem, se o RA não estiver na lista da turma ou se ele já tiver sido usado por outra conta. Nesse caso, corrija na mesma branch e abra um PR novo. Use a **mesma conta do GitHub** o semestre inteiro. Entrega com RA errado não entra na sua nota.
+6. **Nunca** inclua tokens, senhas ou dados pessoais reais (CPF, telefone, endereço), nem no `entrega.md` nem no portfólio. Os dados da Prato Cheio usados no curso são fictícios.
+7. Evidências devem ser **suas**. Prints sem data/hora ou sem identificação podem ser recusados.
+8. **Prazo:** 1 semana após a aula. A data considerada é a do último commit no PR.
+9. Declare no `entrega.md` onde usou IA (Kiro ou outra) e o que revisou.
 
 ## Modelo genérico do `entrega.md`
 
@@ -77,7 +79,6 @@ Cada `TF.md` traz o modelo específico da aula. A base comum é:
 ```markdown
 # Entrega — Aula XX: TÍTULO
 
-**Aluno:** Nome completo
 **RA:** 0000000000
 **Data:** AAAA-MM-DD
 
