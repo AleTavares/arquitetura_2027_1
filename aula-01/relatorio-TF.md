@@ -11,7 +11,7 @@
 | **Módulo** | Módulo 0 — Pensar antes de construir |
 | **Atividade** | TF 01 — Do caos à primeira spec |
 | **Modalidade** | Individual, extraclasse (com base em dinâmica em grupo realizada em sala) |
-| **Prazo** | 1 semana após a aula |
+| **Prazo** | 1 semana após a aula (até 23h59 do dia anterior à aula seguinte) |
 
 ## 1. Contexto
 
@@ -55,7 +55,7 @@ O aluno cria seu repositório público de portfólio e, a partir do estudo de ca
 | Spec e revisão | 30% |
 | Experimento e reflexão | 15% |
 
-Nota mínima para considerar a atividade entregue: 60%.
+A nota da atividade vai de 0 a 10, pela soma dos critérios. Não há nota mínima.
 
 ## 7. Recursos necessários
 

@@ -96,7 +96,8 @@ Se o Bruno não tivesse feito nenhum TF nem TA, a nota final dele seria só 5,2.
 - **Prazo:** 1 semana após a aula (até 23h59 do dia anterior à aula seguinte).
 - **Atraso:** aceito até 1 semana, com desconto de 30%. Depois disso, nota zero.
 - **Formato:** PR neste repositório com **apenas** `entregas/aula-XX/SEU-RA/entrega.md`.
-- **Nota mínima de cada TF para considerá-lo entregue:** 60% dos critérios.
+- **Nota de cada TF:** de 0 a 10, pela soma dos critérios. Não há nota mínima: TF entregue vale a nota que tirar, mesmo que ela seja baixa.
+- **Desafios extras:** são opcionais e não valem ponto.
 - **Plágio:** portfólios ou specs copiados de colegas zeram o TF de ambos. Trabalhos em grupo são permitidos apenas quando o TF disser, e cada aluno entrega o seu PR.
 - **Uso de IA:** obrigatório nesta disciplina (Kiro), **com revisão**. Todo TF tem uma seção "Uso de IA" em que o aluno declara o que a IA gerou e o que ele mudou. Spec aceita sem revisão, ou que o aluno não sabe explicar, é tratada como não entregue.
 
@@ -111,6 +112,10 @@ O projeto é a spec da **Operação Prato Cheio**, construída em três entregas
 | **3 — Conformidade** | 15 | O projeto completo e corrigido, a execução do harness e o relatório de conformidade spec × implementação | É a **prova prática** |
 
 As Entregas 1 e 2 contam **só** como TF. O que você corrigir nelas até a Aula 15 vale na prova prática.
+
+### Prova prática: prazo
+
+O PR e a tag `entrega-3` precisam estar no GitHub **antes do início da Aula 15**. Prova prática entregue depois disso vale **zero**, salvo justificativa aceita pelo professor. O desconto de 30% por atraso é só dos TFs.
 
 ### Prova prática: critérios (5,0)
 

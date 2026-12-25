@@ -12,7 +12,7 @@ Este TF fecha os artefatos que você começou no laboratório.
 
 | Item | Detalhe |
 |------|---------|
-| **Prazo** | 1 semana a partir da data da aula |
+| **Prazo** | 1 semana após a aula (até 23h59 do dia anterior à aula seguinte) |
 | **Forma de entrega** | Pull Request (PR) para o repositório da disciplina |
 | **Pasta de entrega no fork** | `entregas/aula-01/SEU-RA/` |
 | **Conteúdo do PR** | Apenas o arquivo `entrega.md` com links do portfólio + resumo |
@@ -134,11 +134,11 @@ Este TF fecha os artefatos que você começou no laboratório.
 | Spec e revisão | 30% | Requisitos rastreáveis às causas raiz, critérios testáveis, suposições da IA identificadas e tratadas, perguntas em aberto |
 | Experimento e reflexão | 15% | Comparação honesta, com exemplos concretos do que a IA supôs nas duas rodadas |
 
-**Nota mínima para aprovação:** 60%
+**Nota do TF:** de 0 a 10, pela soma dos critérios.
 
 ---
 
-### Desafios Extras (Bônus)
+### Desafios Extras (opcionais, não valem ponto)
 
 1. **Árvore de objetivos:** reescreva a árvore de problemas trocando cada frase negativa pela positiva ("doações perecíveis estragam" → "doações perecíveis são distribuídas antes do vencimento"). Ela é o rascunho dos objetivos do projeto.
 2. **Cynefin:** classifique 6 subproblemas da sua decomposição funcional em claro, complicado ou complexo, e explique por que isso muda a forma de especificar cada um.
@@ -160,7 +160,7 @@ Este TF fecha os artefatos que você começou no laboratório.
 
 ### Prazo e Formato de Entrega
 
-- **Prazo:** 1 semana após a aula
+- **Prazo:** 1 semana após a aula (até 23h59 do dia anterior à aula seguinte)
 - **Formato:** Pull Request no repositório da disciplina
 - **Branch:** `entregas/aula-01/SEU-RA`
 - **Target:** branch `main`
