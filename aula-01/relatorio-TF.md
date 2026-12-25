@@ -63,4 +63,4 @@ Computador com Git e Kiro (plano gratuito) ou, na falta deste, qualquer editor d
 
 ## 8. Relação com o projeto final
 
-O `product.md` e o `requirements.md` iniciados nesta aula são a base da spec do projeto final. Eles serão refinados nas aulas seguintes, receberão design, decisões arquiteturais (ADRs) e tarefas, e na Aula 15 a banca verificará se cada requisito é rastreável até uma causa raiz identificada nesta análise.
+O `product.md` e o `requirements.md` iniciados nesta aula são a base da spec do projeto final. Eles serão refinados nas aulas seguintes, receberão design, decisões arquiteturais (ADRs) e tarefas, e na Aula 15 a prova prática verificará se cada requisito é rastreável até uma causa raiz identificada nesta análise.

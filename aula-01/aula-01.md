@@ -134,9 +134,9 @@ Prof. Alexandre Tavares · UniFAAT · 2027-1
 * Ferramenta central: **Kiro**, no modo **Spec**, desde hoje
 * IA é **obrigatória**, com **revisão humana** declarada em toda entrega
 
-| TA | TFs (01–14) | Projeto final (3 entregas + banca) |
+| Prova (prática 5,0 + teórica 5,0) | TFs (01–14) | TAs |
 |:-:|:-:|:-:|
-| 10% | 50% | 40% |
+| peso 8,0 | 1,5 | 0,5 |
 
 ---
 
@@ -196,7 +196,7 @@ Qual é o **problema**?
 | 09 | **Harness**: a prova de que a solução cumpre a spec |
 | 10–12 | Dados, integrações e nuvem, com custo estimado |
 | 13–14 | Segurança e LGPD, IA como componente |
-| **15** | **Banca: apresentação à diretoria e à Secretaria** |
+| **15** | **Provas: entrega da prática e prova teórica** |
 
 ---
 

@@ -257,7 +257,7 @@ A frase para guardar: **a resolução de problemas decide *qual* problema resolv
 - Cada aluno mantém um repositório público, **`unifaat_arquitetura_portifolio`**, que também é o projeto do Kiro: as specs ficam em `.kiro/specs/`, as análises e decisões nas pastas das aulas.
 - A spec da Prato Cheio começa hoje e cresce o semestre inteiro.
 - **A IA é o rascunho; você é o editor.** Em todo trabalho você vai declarar o que a IA gerou e o que você mudou.
-- Ao final do semestre, a banca vai perguntar de cada requisito: *de qual causa ele veio?* E de cada decisão: *quais eram as alternativas?*
+- Ao final do semestre, as provas vão perguntar de cada requisito: *de qual causa ele veio?* E de cada decisão: *quais eram as alternativas?*
 
 ---
 
@@ -265,8 +265,8 @@ A frase para guardar: **a resolução de problemas decide *qual* problema resolv
 
 **1.** Considere três pedidos que chegaram ao squad: (I) "calcular o peso total de alimentos doados no mês a partir das notas de entrada"; (II) "fazer com que nenhuma família da cidade passe fome"; (III) "redefinir a senha esquecida de uma voluntária no sistema de e-mail da ONG". Segundo o modelo Cynefin, como classificá-los, nessa ordem?
 
-- a) Complexo, complicado, caótico
-- b) Claro, complexo, claro
+- a) Claro, complexo, claro
+- b) Complexo, complicado, caótico
 - c) Complicado, complexo, caótico
 - d) Claro, caótico, complexo
 - e) Complexo, claro, complicado
@@ -275,32 +275,32 @@ A frase para guardar: **a resolução de problemas decide *qual* problema resolv
 
 - a) A voluntária que entregou as cestas não prestou atenção.
 - b) A família agiu de má-fé ao buscar cestas em três pontos.
-- c) Não existe um identificador único de família consultável nos pontos de entrega.
+- c) O WhatsApp é uma ferramenta ruim.
 - d) Há muita pobreza em Atibaia.
-- e) O WhatsApp é uma ferramenta ruim.
+- e) Não existe um identificador único de família consultável nos pontos de entrega.
 
 **3.** Dona Cida disse: "precisamos de um aplicativo para os voluntários". Qual atitude representa o pensamento por **primeiros princípios**?
 
-- a) Pesquisar os aplicativos de bancos de alimentos mais baixados e copiar as funcionalidades.
+- a) Pesquisar os aplicativos de bancos de alimentos mais baixados, comparar as avaliações e copiar as funcionalidades de maior sucesso.
 - b) Começar o protótipo imediatamente para mostrar algo concreto na próxima reunião.
-- c) Perguntar qual necessidade fundamental o aplicativo atenderia e se essa necessidade exige mesmo um aplicativo.
-- d) Pedir à IA que gere um aplicativo completo e ajustar depois.
-- e) Aceitar o pedido, pois o cliente sempre sabe o que precisa.
+- c) Aceitar o pedido, pois o cliente sempre sabe o que precisa.
+- d) Pedir à IA que gere um aplicativo completo, mostrar à Dona Cida e ajustar depois com base no que ela disser.
+- e) Perguntar qual necessidade fundamental o aplicativo atenderia e se essa necessidade exige mesmo um aplicativo.
 
 **4.** Numa árvore de problemas, o problema central é "doações perecíveis estragam antes de serem distribuídas". Um dos efeitos é "famílias recebem menos alimentos frescos do que poderiam". Na passagem para a especificação, esse **efeito** deve se transformar principalmente em:
 
-- a) Um componente do design.
-- b) Uma tarefa do `tasks.md`.
-- c) Uma métrica de sucesso ou critério de aceite que permite verificar se o problema foi resolvido.
-- d) Nada: efeitos devem ser descartados, só causas importam.
+- a) Uma métrica de sucesso ou um critério de aceite.
+- b) Uma tarefa do `tasks.md`, para que a equipe de desenvolvimento a execute.
+- c) Um componente do design.
+- d) Nada: efeitos devem ser descartados, pois só as causas raiz interessam à especificação.
 - e) Uma restrição de tecnologia.
 
 **5.** Sobre a relação entre resolução de problemas complexos e Spec-Driven Development, assinale a alternativa correta:
 
-- a) São alternativas: quem usa spec não precisa analisar o problema, pois a IA faz isso.
-- b) A spec registra o entendimento do problema, torna as suposições (inclusive as da IA) visíveis e permite verificar se a causa foi atacada; a análise do problema garante que a spec descreva o problema certo.
+- a) São alternativas: quem escreve uma spec não precisa analisar o problema antes, pois a IA faz essa análise ao gerar os requisitos.
+- b) A análise encontra o problema certo; a spec registra esse entendimento, expõe as suposições e permite verificar o resultado.
 - c) A resolução de problemas só serve para problemas claros; a spec só serve para problemas caóticos.
-- d) A spec deve ser escrita uma única vez, no início, e não pode mudar durante o projeto.
+- d) A spec deve ser escrita uma única vez, no início, e não pode mudar durante o projeto, para que o entendimento não se perca.
 - e) Com IA, o vibe coding torna a spec desnecessária em qualquer tipo de problema.
 
 ---

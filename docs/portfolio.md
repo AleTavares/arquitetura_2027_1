@@ -1,6 +1,6 @@
 # Portfólio do aluno: `unifaat_arquitetura_portifolio`
 
-Cada aluno cria **um** repositório público no próprio GitHub chamado exatamente **`unifaat_arquitetura_portifolio`**. Ele guarda a spec da Operação Prato Cheio, as análises, os ADRs, os diagramas e o protótipo. É o que a banca abre na Aula 15.
+Cada aluno cria **um** repositório público no próprio GitHub chamado exatamente **`unifaat_arquitetura_portifolio`**. Ele guarda a spec da Operação Prato Cheio, as análises, os ADRs, os diagramas e o protótipo. É o que o professor avalia na prova prática (Aula 15).
 
 O portfólio é também um **projeto do Kiro**: você abre a pasta dele no Kiro, e o Kiro guarda as specs e os *steering files* dentro de `.kiro/`.
 

@@ -60,8 +60,6 @@ Cada grupo tem **90 segundos** e responde três perguntas:
 - Qual premissa vocês derrubaram?
 - Qual solução "óbvia" vocês **não** recomendariam, e por quê?
 
-> **Para o professor:** puxe o debate para a pergunta da aula. *"Se vocês tivessem pedido a uma IA 'faça um app para a academia', o que ela teria entregado? Teria atacado a causa que vocês encontraram?"*
-
 Tire uma foto do cartaz do seu grupo: ela vai para o portfólio (Parte 5).
 
 ---

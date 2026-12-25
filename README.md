@@ -26,7 +26,7 @@ A presidente, Dona Cida, chegou à faculdade com um pedido simples:
 
 > *"Precisamos de um aplicativo."*
 
-**Você faz parte do Squad de Arquitetura que vai atender a Prato Cheio.** A primeira lição do semestre é que *"precisamos de um aplicativo"* é uma **solução**, não um **problema**. Antes de desenhar qualquer coisa, o squad precisa entender o problema de verdade, transformá-lo numa **especificação** e só então decidir a arquitetura. Cada aula resolve um pedaço. Na **Aula 15** o squad apresenta à "diretoria e à Secretaria" (banca) a spec, as decisões de arquitetura e a prova de que a solução cumpre o que foi especificado.
+**Você faz parte do Squad de Arquitetura que vai atender a Prato Cheio.** A primeira lição do semestre é que *"precisamos de um aplicativo"* é uma **solução**, não um **problema**. Antes de desenhar qualquer coisa, o squad precisa entender o problema de verdade, transformá-lo numa **especificação** e só então decidir a arquitetura. Cada aula resolve um pedaço. Na **Aula 15** cada um entrega a **prova prática** (a spec, as decisões de arquitetura e a prova de que a solução cumpre o que foi especificado) e faz a **prova teórica**, sobre o que entregou.
 
 ### Onde vamos chegar
 
@@ -43,7 +43,7 @@ A presidente, Dona Cida, chegou à faculdade com um pedido simples:
 | Sem dinheiro, sem TI e com a Campanha de Natal chegando | Hospedagem, custo mensal e decisões de escalabilidade | 12 |
 | Dados das famílias expostos | Segurança por design e LGPD na spec | 13 |
 | "E se uma IA avisasse o que vai estragar?" | IA especificada como componente e agentes de IA no harness | 14 |
-| Ninguém consegue provar o impacto | Relatório de conformidade spec × solução apresentado à banca | 15 |
+| Ninguém consegue provar o impacto | Relatório de conformidade spec × solução | 15 |
 
 ---
 
@@ -128,7 +128,7 @@ Cada aula tem 4 horas e segue o mesmo ritmo:
 
 | Aula | Tema | Episódio | Laboratório | Entrega (TF) |
 |:---:|---|---|---|---|
-| 15 | Banca: spec, decisões, harness e validação | *"Prestação de contas"* | Apresentação e arguição técnica | **Projeto — Entrega 3:** relatório de conformidade + apresentação |
+| 15 | Provas: entrega da prova prática e prova teórica | *"Prestação de contas"* | Prova teórica, prova comentada e o defeito do colega | **Prova prática — Entrega 3:** portfólio completo + relatório de conformidade |
 
 > As aulas são publicadas neste repositório ao longo do semestre. O link da aula aparece na tabela quando o material estiver disponível.
 
@@ -210,11 +210,11 @@ Não é preciso saber programar para acompanhar a disciplina: o código do prot�
 
 Resumo (detalhes em [docs/avaliacao.md](docs/avaliacao.md)):
 
-| Componente | Peso |
+| Componente | Pontos na nota final |
 |---|:---:|
-| TAs (questões antes da aula, 15×) | 10% |
-| TFs das aulas 01 a 14 (via PR) | 50% |
-| Projeto final: Entregas 1 (Aula 08), 2 (Aula 13) e 3 + banca (Aula 15) | 40% |
+| Prova (Aula 15): prática, 5,0 + teórica, 5,0 = 0 a 10, com peso 8 | 8,0 |
+| TFs das aulas 01 a 14 (via PR) | 1,5 |
+| TAs (questões antes da aula, 15×) | 0,5 |
 
 ## Pré-requisitos dos alunos
 
