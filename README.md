@@ -159,6 +159,7 @@ arquitetura_2027_1/
 ├── scripts/
 │   ├── animar-slides.py          # Aplica o tema, as animações e os fragmentos aos decks Marp
 │   ├── navegacao-slides.js       # Índice e rodapé de navegação (seções, contador, setas) dos slides
+│   ├── gerar-qrcodes.py          # Gera o QR Code do primeiro slide, com o link da aula no GitHub
 │   ├── gerar-fundo-abertura.py   # Gera o fundo animado do primeiro slide (docs/img/fundo-abertura.svg)
 ├── marp.config.mjs               # Embute os diagramas SVG nos slides, anima os títulos e liga as seções (<!-- secao: … -->) ao índice
 └── .github/

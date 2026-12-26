@@ -10,6 +10,7 @@ O que faz:
   - reescreve todo o front matter com o tema UniFAAT (cores e fonte de www.unifaat.com.br,
     logo no canto superior de cada slide, rodapé da disciplina);
   - nas capas (<!-- _class: capa -->), esconde o logo do cabeçalho e coloca o logo branco;
+  - (o QR Code do primeiro slide vem de scripts/gerar-qrcodes.py; aqui fica só o estilo)
   - a capa do primeiro slide vira a abertura (<!-- _class: abertura -->): fundo escuro com o
     feixe de ondas de docs/img/fundo-abertura.svg (gerado por scripts/gerar-fundo-abertura.py),
     logo branco no alto, título grande, sem rodapé nem número de página;
@@ -81,6 +82,10 @@ style: |
   section.abertura h2 { color: #a9d9ec; font-weight: 600; font-size: 1.12em; margin: 0 0 26px; animation: sobe .8s .5s ease-out both; }
   section.abertura p { color: #c9d9e6; font-size: .8em; margin: 4px 0; }
   section.abertura strong { color: #fff; }
+  /* QR Code da aula no primeiro slide (scripts/gerar-qrcodes.py) */
+  section.abertura p:has(> img[src$="qr-aula.png"]) { position: absolute; right: 96px; top: 330px; width: 300px; margin: 0; padding: 0 0 14px; background: #fff; border-radius: 12px; color: #00365d; font-size: 19px; font-weight: 600; line-height: 1.2; text-align: center; }
+  section.abertura img[src$="qr-aula.png"] { display: block; margin: 0 auto; border-radius: 12px; }
+  section.abertura img[src$="qr-aula.png"] + br { display: none; }
   section.episodio { background: #f3f7fa; border-left: 18px solid #21699e; }
   section.episodio h1 { color: #00365d; }
   section.destaque { background: #00365d; color: #fff; justify-content: center; text-align: center; border-bottom: none; }
