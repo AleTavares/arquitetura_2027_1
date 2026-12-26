@@ -24,7 +24,7 @@
 
 Faça login no Kiro **com a conta do GitHub**: é a mesma que vai guardar o portfólio.
 
-> Ainda não sabe usar Git? Tudo bem: a disciplina *Fundamentos da Programação* ensina em paralelo. Aqui você vai copiar os comandos exatos. Se o Git não funcionar de jeito nenhum hoje, use o plano B da Parte 2.
+> Ainda não sabe usar Git? Tudo bem: ele será aprofundado em *Engenharia de Software*, no 2º semestre. Aqui você vai copiar os comandos exatos. Se o Git não funcionar de jeito nenhum hoje, use o plano B da Parte 2.
 
 ---
 

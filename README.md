@@ -5,7 +5,7 @@
 **Professor:** Alexandre Tavares
 **Instituição:** Centro Universitário UniFAAT — Atibaia/SP
 **Semestre:** 2027-1
-**Carga horária:** 15 aulas presenciais de 4 horas (60 horas)
+**Carga horária:** 80 horas, sendo 60 horas em 15 aulas presenciais de 4 horas e 20 horas de atividades em casa (TAs e TFs)
 **Ferramenta central:** [Kiro](https://kiro.dev) no modo **Spec**, desde a primeira aula
 
 > **Filosofia da disciplina:** um arquiteto de soluções não entrega código, entrega **decisões justificadas**. A spec é o contrato. O harness é a prova.
@@ -190,7 +190,7 @@ O passo a passo completo está em [entregas/README.md](entregas/README.md) e no 
 
 > PRs que alterem qualquer arquivo fora de `entregas/` são bloqueados automaticamente.
 
-> **Git e GitHub:** os comandos são aprendidos em paralelo na disciplina *Fundamentos da Programação*. Até lá, cada laboratório traz os comandos exatos para copiar.
+> **Git e GitHub:** o terminal é aprendido em paralelo na disciplina *Fundamentos da Programação*, e o Git é aprofundado em *Engenharia de Software*, no 2º semestre. Aqui, cada laboratório traz os comandos exatos para copiar.
 
 ---
 
