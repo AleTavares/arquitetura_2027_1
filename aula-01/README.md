@@ -33,6 +33,7 @@ Ao final da aula o aluno será capaz de:
 | [aula-01.html](aula-01.html) / [aula-01.md](aula-01.md) | Apresentação |
 | [TA.md](TA.md) | Texto teórico + 5 questões (fazer **antes** da aula) |
 | [laboratorio.md](laboratorio.md) | Passo a passo prático |
+| [guia-github.md](guia-github.md) | **Nunca usou Git ou GitHub? Comece aqui:** passo a passo para entregar os TFs |
 | [TF.md](TF.md) | Trabalho de fixação e regras de entrega |
 | [relatorio-TF.md](relatorio-TF.md) | Descrição do TF para a coordenação |
 

@@ -20,6 +20,8 @@ Este TF fecha os artefatos que você começou no laboratório.
 
 ### Como Entregar via Pull Request
 
+> **Nunca usou GitHub?** Siga o [guia para iniciantes](guia-github.md): ele mostra cada clique e faz a entrega pelo navegador, sem clonar o fork. Os passos abaixo são o resumo para quem já conhece Git.
+
 1. Faça um **fork** do repositório da disciplina (se ainda não fez)
 2. Clone o seu fork localmente
 3. Crie a branch `entregas/aula-01/SEU-RA` e a pasta `entregas/aula-01/SEU-RA/`

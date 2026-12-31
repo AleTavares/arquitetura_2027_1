@@ -6,6 +6,8 @@ O trabalho em si (spec do Kiro, análises, ADRs, diagramas, protótipo) fica no 
 
 ---
 
+> **Nunca usou Git ou GitHub?** Siga o [guia para iniciantes](../aula-01/guia-github.md): ele faz a entrega inteira pelo navegador. O passo a passo abaixo usa o terminal.
+
 ## Preparação (uma vez no semestre)
 
 1. Crie o repositório **`unifaat_arquitetura_portifolio`** no seu GitHub (público). Estrutura em [docs/portfolio.md](../docs/portfolio.md).
@@ -13,7 +15,7 @@ O trabalho em si (spec do Kiro, análises, ADRs, diagramas, protótipo) fica no 
 3. Clone o fork:
 
    ```bash
-   git clone git@github.com:SEU-USUARIO/arquitetura_2027_1.git
+   git clone https://github.com/SEU-USUARIO/arquitetura_2027_1.git
    cd arquitetura_2027_1
    git remote add upstream https://github.com/AleTavares/arquitetura_2027_1.git
    ```
