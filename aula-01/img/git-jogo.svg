@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 630" font-family="Montserrat, Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Git é como salvar o jogo</title>
+<desc id="d">A main é o caminho principal. A branch é um caminho só seu, que sai da main. Cada commit é uma bandeira, um ponto salvo. O merge traz o caminho de volta para a main. O push é um foguete que manda tudo para o GitHub.</desc>
+<rect width="800" height="630" rx="28" fill="#e6f3fb"/>
+<text x="400" y="62" font-size="38" font-weight="700" fill="#00365d" text-anchor="middle">Git é como salvar o jogo</text>
+<g transform="translate(110 150) scale(0.8)"><path d="M-52 22a24 24 0 0 1 2-48a34 34 0 0 1 64-8a28 28 0 0 1 36 56z" fill="#fff"/></g>
+<path d="M50 500H610" stroke="#a9dcf3" stroke-width="34" stroke-linecap="round"/><path d="M150 500C230 500 210 290 300 290H410C500 290 480 500 560 500" fill="none" stroke="#f6d49a" stroke-width="34" stroke-linecap="round"/>
+<path d="M50 500H610" stroke="#fff" stroke-width="4" stroke-dasharray="14 12"/><path d="M150 500C230 500 210 290 300 290H410C500 290 480 500 560 500" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="14 12"/>
+<g transform="translate(110 500)"><path d="M0 0v-66" stroke="#00365d" stroke-width="6" stroke-linecap="round"/><path d="M3 -66l46 16l-46 18z" fill="#21699e"/><circle r="13" fill="#fff" stroke="#00365d" stroke-width="6"/></g>
+<g transform="translate(300 290)"><path d="M0 0v-66" stroke="#00365d" stroke-width="6" stroke-linecap="round"/><path d="M3 -66l46 16l-46 18z" fill="#E8A33D"/><circle r="13" fill="#fff" stroke="#00365d" stroke-width="6"/></g>
+<g transform="translate(410 290)"><path d="M0 0v-66" stroke="#00365d" stroke-width="6" stroke-linecap="round"/><path d="M3 -66l46 16l-46 18z" fill="#E8A33D"/><circle r="13" fill="#fff" stroke="#00365d" stroke-width="6"/></g>
+<g transform="translate(560 500)"><path d="M0 0v-66" stroke="#00365d" stroke-width="6" stroke-linecap="round"/><path d="M3 -66l46 16l-46 18z" fill="#3C8D5A"/><circle r="13" fill="#fff" stroke="#00365d" stroke-width="6"/></g>
+<text x="355" y="160" font-size="30" font-weight="700" fill="#9a6514" text-anchor="middle">commit</text>
+<text x="355" y="192" font-size="25" font-weight="400" fill="#3f4a56" text-anchor="middle">um ponto salvo</text>
+<text x="44" y="290" font-size="30" font-weight="700" fill="#9a6514" text-anchor="start">branch</text>
+<text x="44" y="322" font-size="25" font-weight="400" fill="#3f4a56" text-anchor="start">um caminho</text>
+<text x="44" y="352" font-size="25" font-weight="400" fill="#3f4a56" text-anchor="start">só seu</text>
+<text x="516" y="350" font-size="30" font-weight="700" fill="#2c6b43" text-anchor="start">merge</text>
+<text x="516" y="382" font-size="25" font-weight="400" fill="#3f4a56" text-anchor="start">volta para</text>
+<text x="516" y="412" font-size="25" font-weight="400" fill="#3f4a56" text-anchor="start">a main</text>
+<text x="60" y="566" font-size="30" font-weight="700" fill="#21699e" text-anchor="start">main</text>
+<text x="60" y="598" font-size="25" font-weight="400" fill="#3f4a56" text-anchor="start">o caminho principal</text>
+<path d="M620 500C710 500 722 440 722 300" fill="none" stroke="#00365d" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/>
+<g transform="translate(700 150) scale(1.35)"><path d="M-52 22a24 24 0 0 1 2-48a34 34 0 0 1 64-8a28 28 0 0 1 36 56z" fill="#fff"/></g>
+<text x="696" y="152" font-size="25" font-weight="700" fill="#00365d" text-anchor="middle">GitHub</text>
+<g transform="translate(722 262) scale(0.75)"><path d="M-16 40q16 46 32 0z" fill="#E8A33D"/><path d="M-26 14l-20 30h24zM26 14l20 30h-24z" fill="#C8453B"/><path d="M0 -58c34 26 34 66 20 100h-40c-14-34-14-74 20-100z" fill="#fff" stroke="#00365d" stroke-width="5"/><circle cy="-8" r="11" fill="#a9dcf3" stroke="#00365d" stroke-width="5"/></g>
+<text x="740" y="566" font-size="30" font-weight="700" fill="#00365d" text-anchor="end">push</text>
+<text x="740" y="598" font-size="25" font-weight="400" fill="#3f4a56" text-anchor="end">manda para o GitHub</text>
+</svg>

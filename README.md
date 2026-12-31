@@ -186,7 +186,7 @@ Resumo do fluxo de cada TF:
 3. Adicione **somente** `entregas/aula-XX/SEU-RA/entrega.md`.
 4. Abra o PR com o título `[Aula XX] RA: SEU-RA`, sem o seu nome.
 
-O passo a passo completo está em [entregas/README.md](entregas/README.md) e no `TF.md` de cada aula. A estrutura do portfólio está em [docs/portfolio.md](docs/portfolio.md).
+Quem nunca usou GitHub deve começar pelo [guia para iniciantes](aula-01/guia-github.md). O passo a passo completo está em [entregas/README.md](entregas/README.md) e no `TF.md` de cada aula. A estrutura do portfólio está em [docs/portfolio.md](docs/portfolio.md).
 
 > PRs que alterem qualquer arquivo fora de `entregas/` são bloqueados automaticamente.
 
